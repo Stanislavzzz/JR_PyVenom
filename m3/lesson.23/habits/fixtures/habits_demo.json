@@ -1,0 +1,632 @@
+[
+  {
+    "model": "habits.habit",
+    "pk": 1001,
+    "fields": {
+      "user": 1,
+      "related_habit": null,
+      "place": "Кухня",
+      "time": "07:35:00",
+      "action": "Выпить чашку ароматного чая",
+      "is_pleasant": true,
+      "perdiocity": 1,
+      "reward": null,
+      "duration": 120,
+      "is_public": true,
+      "created_at": "2026-12-20T10:00:00Z",
+      "updated_at": "2026-12-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "habits.habit",
+    "pk": 1002,
+    "fields": {
+      "user": 1,
+      "related_habit": null,
+      "place": "Балкон",
+      "time": "08:05:00",
+      "action": "Послушать пение птиц",
+      "is_pleasant": true,
+      "perdiocity": 1,
+      "reward": null,
+      "duration": 90,
+      "is_public": false,
+      "created_at": "2026-12-20T10:01:00Z",
+      "updated_at": "2026-12-20T10:01:00Z"
+    }
+  },
+  {
+    "model": "habits.habit",
+    "pk": 1003,
+    "fields": {
+      "user": 1,
+      "related_habit": null,
+      "place": "Рабочее место",
+      "time": "10:32:00",
+      "action": "Послушать любимую мелодию",
+      "is_pleasant": true,
+      "perdiocity": 2,
+      "reward": null,
+      "duration": 120,
+      "is_public": true,
+      "created_at": "2026-12-20T10:02:00Z",
+      "updated_at": "2026-12-20T10:02:00Z"
+    }
+  },
+  {
+    "model": "habits.habit",
+    "pk": 1004,
+    "fields": {
+      "user": 1,
+      "related_habit": null,
+      "place": "Парк",
+      "time": "13:03:00",
+      "action": "Сфотографировать красивый вид",
+      "is_pleasant": true,
+      "perdiocity": 3,
+      "reward": null,
+      "duration": 60,
+      "is_public": true,
+      "created_at": "2026-12-20T10:03:00Z",
+      "updated_at": "2026-12-20T10:03:00Z"
+    }
+  },
+  {
+    "model": "habits.habit",
+    "pk": 1005,
+    "fields": {
+      "user": 1,
+      "related_habit": null,
+      "place": "Гостиная",
+      "time": "18:32:00",
+      "action": "Поиграть с котом",
+      "is_pleasant": true,
+      "perdiocity": 1,
+      "reward": null,
+      "duration": 120,
+      "is_public": false,
+      "created_at": "2026-12-20T10:04:00Z",
+      "updated_at": "2026-12-20T10:04:00Z"
+    }
+  },
+  {
+    "model": "habits.habit",
+    "pk": 1006,
+    "fields": {
+      "user": 1,
+      "related_habit": null,
+      "place": "Кресло у окна",
+      "time": "20:02:00",
+      "action": "Прочитать страницу любимой книги",
+      "is_pleasant": true,
+      "perdiocity": 1,
+      "reward": null,
+      "duration": 120,
+      "is_public": true,
+      "created_at": "2026-12-20T10:05:00Z",
+      "updated_at": "2026-12-20T10:05:00Z"
+    }
+  },
+  {
+    "model": "habits.habit",
+    "pk": 1007,
+    "fields": {
+      "user": 1,
+      "related_habit": null,
+      "place": "Спальня",
+      "time": "22:05:00",
+      "action": "Послушать шум моря",
+      "is_pleasant": true,
+      "perdiocity": 1,
+      "reward": null,
+      "duration": 120,
+      "is_public": false,
+      "created_at": "2026-12-20T10:06:00Z",
+      "updated_at": "2026-12-20T10:06:00Z"
+    }
+  },
+  {
+    "model": "habits.habit",
+    "pk": 1008,
+    "fields": {
+      "user": 1,
+      "related_habit": 1001,
+      "place": "Кухня",
+      "time": "07:30:00",
+      "action": "Приготовить завтрак из йогурта и ягод",
+      "is_pleasant": false,
+      "perdiocity": 1,
+      "reward": null,
+      "duration": 120,
+      "is_public": true,
+      "created_at": "2026-12-20T10:07:00Z",
+      "updated_at": "2026-12-20T10:07:00Z"
+    }
+  },
+  {
+    "model": "habits.habit",
+    "pk": 1009,
+    "fields": {
+      "user": 1,
+      "related_habit": 1002,
+      "place": "Балкон",
+      "time": "08:03:00",
+      "action": "Сделать разминку для плеч",
+      "is_pleasant": false,
+      "perdiocity": 1,
+      "reward": null,
+      "duration": 90,
+      "is_public": false,
+      "created_at": "2026-12-20T10:08:00Z",
+      "updated_at": "2026-12-20T10:08:00Z"
+    }
+  },
+  {
+    "model": "habits.habit",
+    "pk": 1010,
+    "fields": {
+      "user": 1,
+      "related_habit": 1003,
+      "place": "Рабочее место",
+      "time": "10:30:00",
+      "action": "Разобрать бумаги на столе",
+      "is_pleasant": false,
+      "perdiocity": 2,
+      "reward": null,
+      "duration": 120,
+      "is_public": true,
+      "created_at": "2026-12-20T10:09:00Z",
+      "updated_at": "2026-12-20T10:09:00Z"
+    }
+  },
+  {
+    "model": "habits.habit",
+    "pk": 1011,
+    "fields": {
+      "user": 1,
+      "related_habit": 1004,
+      "place": "Парк",
+      "time": "13:00:00",
+      "action": "Пройти быстрым шагом до смотровой площадки",
+      "is_pleasant": false,
+      "perdiocity": 3,
+      "reward": null,
+      "duration": 120,
+      "is_public": true,
+      "created_at": "2026-12-20T10:10:00Z",
+      "updated_at": "2026-12-20T10:10:00Z"
+    }
+  },
+  {
+    "model": "habits.habit",
+    "pk": 1012,
+    "fields": {
+      "user": 1,
+      "related_habit": 1005,
+      "place": "Прихожая",
+      "time": "18:30:00",
+      "action": "Убрать обувь и верхнюю одежду на место",
+      "is_pleasant": false,
+      "perdiocity": 1,
+      "reward": null,
+      "duration": 60,
+      "is_public": false,
+      "created_at": "2026-12-20T10:11:00Z",
+      "updated_at": "2026-12-20T10:11:00Z"
+    }
+  },
+  {
+    "model": "habits.habit",
+    "pk": 1013,
+    "fields": {
+      "user": 1,
+      "related_habit": 1006,
+      "place": "Кресло у окна",
+      "time": "20:00:00",
+      "action": "Повторить пять английских слов по карточкам",
+      "is_pleasant": false,
+      "perdiocity": 1,
+      "reward": null,
+      "duration": 120,
+      "is_public": true,
+      "created_at": "2026-12-20T10:12:00Z",
+      "updated_at": "2026-12-20T10:12:00Z"
+    }
+  },
+  {
+    "model": "habits.habit",
+    "pk": 1014,
+    "fields": {
+      "user": 1,
+      "related_habit": 1007,
+      "place": "Спальня",
+      "time": "22:03:00",
+      "action": "Записать три приятных события дня",
+      "is_pleasant": false,
+      "perdiocity": 1,
+      "reward": null,
+      "duration": 120,
+      "is_public": false,
+      "created_at": "2026-12-20T10:13:00Z",
+      "updated_at": "2026-12-20T10:13:00Z"
+    }
+  },
+  {
+    "model": "habits.habit",
+    "pk": 1015,
+    "fields": {
+      "user": 1,
+      "related_habit": null,
+      "place": "Спальня",
+      "time": "07:00:00",
+      "action": "Заправить кровать",
+      "is_pleasant": false,
+      "perdiocity": 1,
+      "reward": "Открыть шторы и полюбоваться видом из окна",
+      "duration": 60,
+      "is_public": true,
+      "created_at": "2026-12-20T10:14:00Z",
+      "updated_at": "2026-12-20T10:14:00Z"
+    }
+  },
+  {
+    "model": "habits.habit",
+    "pk": 1016,
+    "fields": {
+      "user": 1,
+      "related_habit": null,
+      "place": "Ванная",
+      "time": "07:05:00",
+      "action": "Почистить зубы",
+      "is_pleasant": false,
+      "perdiocity": 1,
+      "reward": "Включить утренний плейлист",
+      "duration": 120,
+      "is_public": false,
+      "created_at": "2026-12-20T10:15:00Z",
+      "updated_at": "2026-12-20T10:15:00Z"
+    }
+  },
+  {
+    "model": "habits.habit",
+    "pk": 1017,
+    "fields": {
+      "user": 1,
+      "related_habit": null,
+      "place": "Кухня",
+      "time": "07:10:00",
+      "action": "Выпить стакан воды",
+      "is_pleasant": false,
+      "perdiocity": 1,
+      "reward": "Съесть несколько свежих ягод",
+      "duration": 30,
+      "is_public": true,
+      "created_at": "2026-12-20T10:16:00Z",
+      "updated_at": "2026-12-20T10:16:00Z"
+    }
+  },
+  {
+    "model": "habits.habit",
+    "pk": 1018,
+    "fields": {
+      "user": 1,
+      "related_habit": null,
+      "place": "Гостиная",
+      "time": "07:15:00",
+      "action": "Сделать десять приседаний",
+      "is_pleasant": false,
+      "perdiocity": 2,
+      "reward": "Потанцевать под любимую песню",
+      "duration": 45,
+      "is_public": true,
+      "created_at": "2026-12-20T10:17:00Z",
+      "updated_at": "2026-12-20T10:17:00Z"
+    }
+  },
+  {
+    "model": "habits.habit",
+    "pk": 1019,
+    "fields": {
+      "user": 1,
+      "related_habit": null,
+      "place": "Подоконник",
+      "time": "07:20:00",
+      "action": "Проверить влажность почвы в цветочных горшках",
+      "is_pleasant": false,
+      "perdiocity": 3,
+      "reward": "Сфотографировать новые листья",
+      "duration": 60,
+      "is_public": false,
+      "created_at": "2026-12-20T10:18:00Z",
+      "updated_at": "2026-12-20T10:18:00Z"
+    }
+  },
+  {
+    "model": "habits.habit",
+    "pk": 1020,
+    "fields": {
+      "user": 1,
+      "related_habit": null,
+      "place": "Прихожая",
+      "time": "08:15:00",
+      "action": "Положить в рюкзак бутылку воды",
+      "is_pleasant": false,
+      "perdiocity": 1,
+      "reward": "Включить аудиокнигу по дороге на работу",
+      "duration": 20,
+      "is_public": false,
+      "created_at": "2026-12-20T10:19:00Z",
+      "updated_at": "2026-12-20T10:19:00Z"
+    }
+  },
+  {
+    "model": "habits.habit",
+    "pk": 1021,
+    "fields": {
+      "user": 1,
+      "related_habit": null,
+      "place": "Рабочее место",
+      "time": "09:00:00",
+      "action": "Записать три главные задачи на день",
+      "is_pleasant": false,
+      "perdiocity": 1,
+      "reward": "Приготовить кофе с корицей",
+      "duration": 90,
+      "is_public": true,
+      "created_at": "2026-12-20T10:20:00Z",
+      "updated_at": "2026-12-20T10:20:00Z"
+    }
+  },
+  {
+    "model": "habits.habit",
+    "pk": 1022,
+    "fields": {
+      "user": 1,
+      "related_habit": null,
+      "place": "Кабинет",
+      "time": "09:45:00",
+      "action": "Посмотреть вдаль и дать глазам отдохнуть",
+      "is_pleasant": false,
+      "perdiocity": 1,
+      "reward": "Рассмотреть фотографию из отпуска",
+      "duration": 30,
+      "is_public": true,
+      "created_at": "2026-12-20T10:21:00Z",
+      "updated_at": "2026-12-20T10:21:00Z"
+    }
+  },
+  {
+    "model": "habits.habit",
+    "pk": 1023,
+    "fields": {
+      "user": 1,
+      "related_habit": null,
+      "place": "Рабочее место",
+      "time": "11:00:00",
+      "action": "Сделать разминку для кистей",
+      "is_pleasant": false,
+      "perdiocity": 1,
+      "reward": "Нанести на руки ароматный крем",
+      "duration": 45,
+      "is_public": true,
+      "created_at": "2026-12-20T10:22:00Z",
+      "updated_at": "2026-12-20T10:22:00Z"
+    }
+  },
+  {
+    "model": "habits.habit",
+    "pk": 1024,
+    "fields": {
+      "user": 1,
+      "related_habit": null,
+      "place": "Офис",
+      "time": "12:00:00",
+      "action": "Пройти один лестничный пролёт пешком",
+      "is_pleasant": false,
+      "perdiocity": 2,
+      "reward": "Выпить воды с лимоном",
+      "duration": 60,
+      "is_public": true,
+      "created_at": "2026-12-20T10:23:00Z",
+      "updated_at": "2026-12-20T10:23:00Z"
+    }
+  },
+  {
+    "model": "habits.habit",
+    "pk": 1025,
+    "fields": {
+      "user": 1,
+      "related_habit": null,
+      "place": "Кухня",
+      "time": "12:30:00",
+      "action": "Нарезать свежие овощи к обеду",
+      "is_pleasant": false,
+      "perdiocity": 1,
+      "reward": "Добавить к овощам любимый соус",
+      "duration": 90,
+      "is_public": true,
+      "created_at": "2026-12-20T10:24:00Z",
+      "updated_at": "2026-12-20T10:24:00Z"
+    }
+  },
+  {
+    "model": "habits.habit",
+    "pk": 1026,
+    "fields": {
+      "user": 1,
+      "related_habit": null,
+      "place": "Рабочее место",
+      "time": "14:00:00",
+      "action": "Разобрать пять писем во входящих",
+      "is_pleasant": false,
+      "perdiocity": 2,
+      "reward": "Посмотреть короткий смешной ролик",
+      "duration": 120,
+      "is_public": false,
+      "created_at": "2026-12-20T10:25:00Z",
+      "updated_at": "2026-12-20T10:25:00Z"
+    }
+  },
+  {
+    "model": "habits.habit",
+    "pk": 1027,
+    "fields": {
+      "user": 1,
+      "related_habit": null,
+      "place": "Кабинет",
+      "time": "15:30:00",
+      "action": "Протереть клавиатуру и мышь",
+      "is_pleasant": false,
+      "perdiocity": 7,
+      "reward": "Выбрать новые обои для рабочего стола",
+      "duration": 90,
+      "is_public": false,
+      "created_at": "2026-12-20T10:26:00Z",
+      "updated_at": "2026-12-20T10:26:00Z"
+    }
+  },
+  {
+    "model": "habits.habit",
+    "pk": 1028,
+    "fields": {
+      "user": 1,
+      "related_habit": null,
+      "place": "Рабочее место",
+      "time": "17:50:00",
+      "action": "Записать, с какой задачи начать завтра",
+      "is_pleasant": false,
+      "perdiocity": 1,
+      "reward": "Решить одну головоломку",
+      "duration": 60,
+      "is_public": true,
+      "created_at": "2026-12-20T10:27:00Z",
+      "updated_at": "2026-12-20T10:27:00Z"
+    }
+  },
+  {
+    "model": "habits.habit",
+    "pk": 1029,
+    "fields": {
+      "user": 1,
+      "related_habit": null,
+      "place": "Кухня",
+      "time": "18:45:00",
+      "action": "Составить список покупок на неделю",
+      "is_pleasant": false,
+      "perdiocity": 7,
+      "reward": "Выбрать десерт на выходные",
+      "duration": 120,
+      "is_public": false,
+      "created_at": "2026-12-20T10:28:00Z",
+      "updated_at": "2026-12-20T10:28:00Z"
+    }
+  },
+  {
+    "model": "habits.habit",
+    "pk": 1030,
+    "fields": {
+      "user": 1,
+      "related_habit": null,
+      "place": "Гостиная",
+      "time": "19:00:00",
+      "action": "Протереть пыль на книжной полке",
+      "is_pleasant": false,
+      "perdiocity": 5,
+      "reward": "Полистать альбом с иллюстрациями",
+      "duration": 90,
+      "is_public": false,
+      "created_at": "2026-12-20T10:29:00Z",
+      "updated_at": "2026-12-20T10:29:00Z"
+    }
+  },
+  {
+    "model": "habits.habit",
+    "pk": 1031,
+    "fields": {
+      "user": 1,
+      "related_habit": null,
+      "place": "Кухня",
+      "time": "19:30:00",
+      "action": "Протереть стол после ужина",
+      "is_pleasant": false,
+      "perdiocity": 1,
+      "reward": "Заварить мятный чай",
+      "duration": 45,
+      "is_public": true,
+      "created_at": "2026-12-20T10:30:00Z",
+      "updated_at": "2026-12-20T10:30:00Z"
+    }
+  },
+  {
+    "model": "habits.habit",
+    "pk": 1032,
+    "fields": {
+      "user": 1,
+      "related_habit": null,
+      "place": "Письменный стол",
+      "time": "20:30:00",
+      "action": "Записать расходы за день",
+      "is_pleasant": false,
+      "perdiocity": 1,
+      "reward": "Посмотреть фотографии из любимого путешествия",
+      "duration": 120,
+      "is_public": false,
+      "created_at": "2026-12-20T10:31:00Z",
+      "updated_at": "2026-12-20T10:31:00Z"
+    }
+  },
+  {
+    "model": "habits.habit",
+    "pk": 1033,
+    "fields": {
+      "user": 1,
+      "related_habit": null,
+      "place": "Гостиная",
+      "time": "21:00:00",
+      "action": "Рассортировать бумагу и пластик для переработки",
+      "is_pleasant": false,
+      "perdiocity": 4,
+      "reward": "Посмотреть короткое видео о природе",
+      "duration": 120,
+      "is_public": true,
+      "created_at": "2026-12-20T10:32:00Z",
+      "updated_at": "2026-12-20T10:32:00Z"
+    }
+  },
+  {
+    "model": "habits.habit",
+    "pk": 1034,
+    "fields": {
+      "user": 1,
+      "related_habit": null,
+      "place": "Спальня",
+      "time": "21:30:00",
+      "action": "Подготовить одежду на завтра",
+      "is_pleasant": false,
+      "perdiocity": 1,
+      "reward": "Переодеться в уютную пижаму",
+      "duration": 90,
+      "is_public": false,
+      "created_at": "2026-12-20T10:33:00Z",
+      "updated_at": "2026-12-20T10:33:00Z"
+    }
+  },
+  {
+    "model": "habits.habit",
+    "pk": 1035,
+    "fields": {
+      "user": 1,
+      "related_habit": null,
+      "place": "Ванная",
+      "time": "21:45:00",
+      "action": "Заменить полотенце для рук",
+      "is_pleasant": false,
+      "perdiocity": 6,
+      "reward": "Воспользоваться любимым кремом для лица",
+      "duration": 30,
+      "is_public": false,
+      "created_at": "2026-12-20T10:34:00Z",
+      "updated_at": "2026-12-20T10:34:00Z"
+    }
+  }
+]
